@@ -42,3 +42,8 @@ vcpkg_installed
 
 # debug information files
 *.dwo
+
+# Rust
+rust_src/target/
+rust_src/Cargo.lock
+rust_src/wrappers/websockets/Cargo.lock
