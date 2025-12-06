@@ -1,0 +1,29 @@
+[package]
+name = "secscoredb-websockets"
+version = "1.0.0"
+edition = "2021"
+description = "SecScoreDB WebSocket Server"
+license = "LGPL-2.1"
+authors = ["SecScoreDB Team"]
+
+[[bin]]
+name = "secscoredb-websockets"
+path = "src/main.rs"
+
+[dependencies]
+secscoredb = { path = "../.." }
+
+# WebSocket
+tokio = { version = "1.35", features = ["full"] }
+tokio-tungstenite = "0.21"
+futures-util = "0.3"
+
+# JSON
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Error handling
+thiserror = "1.0"
+
+# Chrono for time handling
+chrono = { version = "0.4", features = ["serde"] }
